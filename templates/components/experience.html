@@ -1,0 +1,115 @@
+<!-- templates/components/experience.html -->
+<section id="experience" class="section">
+    <div class="container">
+        <h2 class="section-title fade-in">Experience & Timeline</h2>
+        
+        <!-- Main Timeline -->
+        <div class="timeline-container">
+            <div class="timeline">
+                {% for exp in experience %}
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker" style="background-color: {{ exp.color }};">
+                        <i class="{{ exp.icon }}"></i>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <h3>{{ exp.position }}</h3>
+                            <h4>{{ exp.company }}</h4>
+                            <div class="timeline-duration">
+                                <i class="fas fa-calendar"></i> {{ exp.duration }}
+                                <span class="timeline-location">
+                                    <i class="fas fa-map-marker-alt"></i> {{ exp.location }}
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <p class="timeline-description">{{ exp.description }}</p>
+                        
+                        <div class="responsibilities">
+                            <h5>Key Responsibilities:</h5>
+                            <ul>
+                                {% for responsibility in exp.responsibilities %}
+                                <li>{{ responsibility }}</li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                        
+                        <div class="skills-used">
+                            {% for skill in exp.skills %}
+                            <span class="skill-badge">{{ skill }}</span>
+                            {% endfor %}
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+        
+        <!-- Internships Grid -->
+        <div class="internship-section" style="margin-top: 5rem;">
+            <h3 class="sub-title fade-in">Internships</h3>
+            <div class="internship-grid">
+                <div class="internship-card glass-card fade-in">
+                    <div class="internship-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h4>CTF Developer Intern</h4>
+                    <p class="internship-company">Razzify</p>
+                    <p class="internship-duration">Sep 2025 - Present | Remote</p>
+                    <div class="internship-skills">
+                        <span>Web Security</span>
+                        <span>CTF Development</span>
+                        <span>Red Teaming</span>
+                    </div>
+                </div>
+                
+                <div class="internship-card glass-card fade-in">
+                    <div class="internship-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Security Research</h4>
+                    <p class="internship-company">Independent</p>
+                    <p class="internship-duration">2023 - Present | Self-paced</p>
+                    <div class="internship-skills">
+                        <span>Tool Development</span>
+                        <span>CTF Competitions</span>
+                        <span>Open Source</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- CTF Achievements -->
+        <div class="achievement-section" style="margin-top: 5rem;">
+            <h3 class="sub-title fade-in">CTF & Competition Timeline</h3>
+            <div class="achievement-timeline">
+                <div class="achievement-item fade-in">
+                    <div class="achievement-date">2025</div>
+                    <div class="achievement-content glass-card">
+                        <h4>OWASP Hacker's Gambit 2025</h4>
+                        <p class="achievement-rank">5th Place (Team GenZCTF)</p>
+                        <p class="achievement-desc">Web security and exploitation challenges</p>
+                    </div>
+                </div>
+                
+                <div class="achievement-item fade-in">
+                    <div class="achievement-date">2024</div>
+                    <div class="achievement-content glass-card">
+                        <h4>TryHackMe Industrial CTF</h4>
+                        <p class="achievement-rank">26th Place (Solo)</p>
+                        <p class="achievement-desc">Industrial control systems security</p>
+                    </div>
+                </div>
+                
+                <div class="achievement-item fade-in">
+                    <div class="achievement-date">2024</div>
+                    <div class="achievement-content glass-card">
+                        <h4>Shakti CTF</h4>
+                        <p class="achievement-rank">54th Overall | Top 15 Women</p>
+                        <p class="achievement-desc">All-women cybersecurity competition</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

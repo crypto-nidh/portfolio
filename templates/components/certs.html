@@ -1,0 +1,24 @@
+<section id="certifications" class="section">
+    <div class="container">
+        <h2 class="section-title fade-in">Certifications</h2>
+
+        <div class="cert-carousel">
+            <div class="cert-track" id="cert-track">
+                {% for c in certs %}
+                <div class="cert-item">
+                    {% if c.image %}
+                    <img src="/static/images/certificates/{{ c.image }}" alt="{{ c.title }}">
+                    {% else %}
+                    <div style="height:140px;display:flex;align-items:center;justify-content:center;color:var(--neon-blue);">No image</div>
+                    {% endif %}
+                    <h4>{{ c.title }}</h4>
+                    <div class="meta">{{ c.issuer }} • {{ c.year }}</div>
+                    {% if c.notes %}<p>{{ c.notes }}</p>{% endif %}
+                </div>
+                {% else %}
+                <p>No certificates yet. Add entries to <code>data/certs.json</code>.</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>

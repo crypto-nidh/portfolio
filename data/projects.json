@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "title": "Phishing Email Detection",
+        "description": "ML-powered phishing detection system for analyzing email content",
+        "tech": ["Python", "Machine Learning", "Cybersecurity"],
+        "github": "https://github.com/crytpo-nidh/phishing-detection",
+        "live": null,
+        "image": "project1.jpg"
+    },
+    {
+        "id": 2,
+        "title": "Suspicious Link Analyzer",
+        "description": "Web-based URL analyzer to detect malicious or unsafe links",
+        "tech": ["JavaScript", "Web Security", "APIs"],
+        "github": "https://github.com/crytpo-nidh/link-analyzer",
+        "live": null,
+        "image": "project2.jpg"
+    },
+    {
+        "id": 3,
+        "title": "QRShield - Secure QR Scanner",
+        "description": "Secure QR-scanning tool that flags suspicious links before opening",
+        "tech": ["Python", "Security", "Mobile"],
+        "github": "https://github.com/crytpo-nidh/qrshield",
+        "live": null,
+        "image": "project3.jpg"
+    },
+    {
+        "id": 4,
+        "title": "PassGuardian - Password Strength Tool",
+        "description": "JS-based tool for real-time password strength feedback",
+        "tech": ["JavaScript", "Security", "UI/UX"],
+        "github": "https://github.com/crytpo-nidh/passguardian",
+        "live": null,
+        "image": "project4.jpg"
+    },
+    {
+        "id": 5,
+        "title": "Python Keylogger (Educational)",
+        "description": "Educational keylogger for understanding attacker techniques",
+        "tech": ["Python", "Security", "Educational"],
+        "github": "https://github.com/crytpo-nidh/edu-keylogger",
+        "live": null,
+        "image": "project5.jpg"
+    }
+]

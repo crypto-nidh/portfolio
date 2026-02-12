@@ -1,0 +1,91 @@
+{
+    "experience": [
+        {
+            "id": 1,
+            "company": "Razzify",
+            "position": "CTF Developer Intern",
+            "duration": "September 2025 - Present",
+            "location": "Remote",
+            "description": "Creating web security CTF challenges and attacker-based scenarios",
+            "responsibilities": [
+                "Created web security CTF challenges (SQLi, XSS, IDOR, auth bypass)",
+                "Designed attacker-based scenarios and exploitation chains",
+                "Improved red teaming and web pentesting skills",
+                "Developed realistic vulnerability scenarios for training",
+                "Collaborated with security team to design secure challenges"
+            ],
+            "skills": ["Web Security", "CTF Development", "Red Teaming", "Python", "JavaScript"],
+            "icon": "fas fa-code",
+            "color": "#00d9ff"
+        },
+        {
+            "id": 2,
+            "company": "Poornima University",
+            "position": "B.Tech Computer Science (Cybersecurity)",
+            "duration": "2023 - 2027 (Expected)",
+            "location": "Jaipur, Rajasthan",
+            "description": "Pursuing specialization in Cybersecurity with hands-on projects",
+            "responsibilities": [
+                "Maintaining CGPA of 8.5+ in cybersecurity specialization",
+                "Leading cybersecurity club activities and workshops",
+                "Participating in inter-college CTF competitions",
+                "Developing security tools and scripts as academic projects",
+                "Researching latest cybersecurity threats and defenses"
+            ],
+            "skills": ["Network Security", "Digital Forensics", "Cryptography", "Python", "Linux"],
+            "icon": "fas fa-graduation-cap",
+            "color": "#9d4edd"
+        },
+        {
+            "id": 3,
+            "company": "Personal Projects & CTFs",
+            "position": "Independent Security Researcher",
+            "duration": "2023 - Present",
+            "location": "Remote",
+            "description": "Self-driven learning through projects, labs, and CTF competitions",
+            "responsibilities": [
+                "Developed 5+ security tools (Phishing detection, URL analyzer, etc.)",
+                "Ranked in top 1% on TryHackMe platform",
+                "Participated in 10+ national/international CTF competitions",
+                "Created educational content for cybersecurity beginners",
+                "Maintained active GitHub with open-source security tools"
+            ],
+            "skills": ["CTF", "Tool Development", "Research", "Documentation", "Open Source"],
+            "icon": "fas fa-user-secret",
+            "color": "#00ff88"
+        },
+        {
+            "id": 4,
+            "company": "Rawat Public School",
+            "position": "Science Stream Student",
+            "duration": "Graduated 2022",
+            "location": "Rajasthan",
+            "description": "Foundation in Science with focus on Computer Applications",
+            "responsibilities": [
+                "Scored 95% in Computer Science in Class XII",
+                "Participated in school-level cybersecurity workshops",
+                "Developed basic web applications as school projects",
+                "Mentored classmates in computer fundamentals",
+                "Organized tech events and coding competitions"
+            ],
+            "skills": ["Programming Basics", "Web Development", "Team Leadership", "Problem Solving"],
+            "icon": "fas fa-school",
+            "color": "#ff6b6b"
+        }
+    ],
+    "internships": [
+        {
+            "title": "CTF Developer Intern",
+            "company": "Razzify",
+            "duration": "3 months",
+            "type": "Full-time Remote"
+        }
+    ],
+    "achievements": [
+        "Top 1% on TryHackMe Global Ranking",
+        "5th Place - OWASP Hacker's Gambit 2025 CTF",
+        "27th Place - CyberNeonGen CTF (Solo)",
+        "26th Place - TryHackMe Industrial CTF (Solo)",
+        "54th Overall in Shakti CTF"
+    ]
+}

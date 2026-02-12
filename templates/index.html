@@ -1,0 +1,75 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nidhi Kathayat | Cybersecurity Portfolio</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/components.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/animations.css') }}">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    {% include 'components/header.html' %}
+    
+    <!-- Hero Section with 3D Mountains -->
+    {% include 'components/hero.html' %}
+    
+    <!-- About Section -->
+    {% include 'components/about.html' %}
+    
+    <!-- Skills Galaxy -->
+    {% include 'components/skills.html' %}
+    
+    <!-- Projects Showcase -->
+    {% include 'components/projects.html' %}
+    
+    <!-- Certifications -->
+    {% include 'components/certs.html' %}
+    
+    <!-- Achievements -->
+    {% include 'components/achievements.html' %}
+    
+    <!-- Contact Form -->
+    {% include 'components/contact.html' %}
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">NK</div>
+            <p>Cybersecurity Specialist | SOC Analyst | CTF Player</p>
+            <div class="social-links">
+                <a href="https://github.com/crytpo-nidh" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/nidhikathayat" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:nidhikathayat03@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://tryhackme.com" target="_blank"><i class="fas fa-shield-alt"></i></a>
+            </div>
+            <p class="copyright">© 2024 Nidhi Kathayat. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- JS Files -->
+    <script src="{{ url_for('static', filename='js/three-scene.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/particles.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/form-handler.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/cert-carousel.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/experience-timeline.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

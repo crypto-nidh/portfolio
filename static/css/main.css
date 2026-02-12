@@ -1,0 +1,194 @@
+/* static/css/main.css */
+:root {
+    --space-blue: #0a0e17;
+    --deep-space: #050810;
+    --neon-blue: #00d9ff;
+    --cyber-purple: #9d4edd;
+    --hacker-green: #00ff88;
+    --mountain-gray: #1a2430;
+    --light-text: #e2f3f5;
+    --card-bg: rgba(26, 36, 48, 0.85);
+    --glass-bg: rgba(255, 255, 255, 0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--deep-space);
+    color: var(--light-text);
+    overflow-x: hidden;
+    background-image: 
+        radial-gradient(circle at 20% 50%, rgba(0, 217, 255, 0.05) 0%, transparent 20%),
+        radial-gradient(circle at 80% 20%, rgba(157, 78, 221, 0.05) 0%, transparent 20%);
+}
+
+/* Typography */
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+h1 {
+    font-size: 4rem;
+    background: linear-gradient(90deg, var(--neon-blue), var(--cyber-purple));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 30px rgba(0, 217, 255, 0.3);
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    position: relative;
+    display: inline-block;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--neon-blue), transparent);
+}
+
+/* Section Styles */
+.section {
+    padding: 100px 5%;
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+/* Glass Card Effect */
+.glass-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.glass-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 217, 255, 0.2);
+}
+
+/* Cyber Button */
+.cyber-btn {
+    padding: 1rem 2rem;
+    background: transparent;
+    border: 2px solid var(--neon-blue);
+    color: var(--neon-blue);
+    font-family: 'Orbitron', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.cyber-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 217, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.cyber-btn:hover::before {
+    left: 100%;
+}
+
+.cyber-btn:hover {
+    background: rgba(0, 217, 255, 0.1);
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+    
+    h2 {
+        font-size: 2rem;
+    }
+    
+    .section {
+        padding: 60px 5%;
+    }
+}
+
+/* Centering helper and day-mode (light theme) */
+:root {
+    --center-max-width: 1100px;
+}
+
+main.site-main { /* optional main wrapper when used */
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    align-items: center;
+    max-width: var(--center-max-width);
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Light / Day mode */
+body.day, body.light-theme {
+    --space-blue: #f6f9fc;
+    --deep-space: #ffffff;
+    --neon-blue: #0b6fb5;
+    --cyber-purple: #6b49a6;
+    --hacker-green: #00a86b;
+    --mountain-gray: #f1f3f5;
+    --light-text: #091825;
+    --card-bg: rgba(11, 24, 36, 0.04);
+    --glass-bg: rgba(11, 18, 32, 0.02);
+}
+
+/* Certificates carousel styles */
+.cert-carousel {
+    width: 100%;
+    overflow: hidden;
+}
+.cert-track {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    will-change: transform;
+}
+.cert-item {
+    min-width: 220px;
+    flex: 0 0 auto;
+    background: var(--glass-bg);
+    border-radius: 10px;
+    padding: 0.75rem;
+    text-align: center;
+}
+.cert-item img{width:100%;height:140px;object-fit:cover;border-radius:6px}
+.cert-item .meta{font-size:0.9rem;color:var(--light-text)}
+.cert-item h4{margin:0.5rem 0 0.25rem}
+
+/* visible animation class (applies via JS) */
+.in-view{transform:translateY(0);opacity:1;transition:all 450ms cubic-bezier(.2,.9,.2,1)}
+.timeline-item{opacity:0;transform:translateY(12px)}

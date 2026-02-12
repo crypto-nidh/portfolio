@@ -1,0 +1,22 @@
+{
+    "red_teaming": [
+        "Enumeration", "Privilege Escalation", "Exploitation", 
+        "Payload Crafting", "CTF Challenges", "Custom Keylogger Development"
+    ],
+    "security_ops": [
+        "SIEM Monitoring", "Alert Triage", "Log Analysis", 
+        "Threat Hunting", "Incident Response", "Malware Analysis"
+    ],
+    "networking": [
+        "TCP/IP", "DNS", "DHCP", "OSI Model", 
+        "Packet Analysis", "Nmap", "Wireshark"
+    ],
+    "tools": [
+        "Wireshark", "Nmap", "Burp Suite", "Metasploit", 
+        "Splunk", "ELK Stack", "Suricata", "Nessus"
+    ],
+    "programming": [
+        "Python", "Bash", "HTML/CSS", "SQL", 
+        "C", "JavaScript", "Git", "Docker"
+    ]
+}
